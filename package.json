@@ -1,0 +1,24 @@
+{
+  "name": "remotion-demo",
+  "version": "1.0.0",
+  "description": "Remotion demo — programmatic video with React",
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "build": "npx remotion render src/index.ts",
+    "render:stats": "npx remotion render src/index.ts StatsCard out/stats.mp4",
+    "render:kinetic": "npx remotion render src/index.ts KineticTypography out/kinetic.mp4",
+    "render:logo": "npx remotion render src/index.ts LogoReveal out/logo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
