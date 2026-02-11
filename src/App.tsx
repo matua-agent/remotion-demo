@@ -4,6 +4,12 @@ import { Player } from "@remotion/player";
 import { StatsCard } from "./StatsCard";
 import { KineticTypography } from "./KineticTypography";
 import { LogoReveal } from "./LogoReveal";
+import { GitHubHeatmap } from "./GitHubHeatmap";
+import { DurabilityDecay } from "./DurabilityDecay";
+import { PortfolioShowcase } from "./PortfolioShowcase";
+import { CurrencyTicker } from "./CurrencyTicker";
+import { WorkoutRecap } from "./WorkoutRecap";
+import { CodeCommitCounter } from "./CodeCommitCounter";
 
 const COMPOSITIONS = [
   {
@@ -44,6 +50,66 @@ const COMPOSITIONS = [
       words: ["Build.", "Ship.", "Iterate.", "Repeat."],
     },
   },
+  {
+    id: "GitHubHeatmap",
+    title: "GitHub Heatmap",
+    description: "Animated contribution grid that fills in over time — like GitHub's activity graph but animated with brand colors.",
+    component: GitHubHeatmap,
+    durationInFrames: 240,
+    width: 1920,
+    height: 1080,
+    props: {},
+  },
+  {
+    id: "DurabilityDecay",
+    title: "Durability Decay",
+    description: "Animated chart showing power output declining over time with the durability score appearing.",
+    component: DurabilityDecay,
+    durationInFrames: 210,
+    width: 1920,
+    height: 1080,
+    props: {},
+  },
+  {
+    id: "PortfolioShowcase",
+    title: "Portfolio Reel",
+    description: "Slides through project mockups with smooth transitions — app name, tech stack badges, and tagline.",
+    component: PortfolioShowcase,
+    durationInFrames: 240,
+    width: 1920,
+    height: 1080,
+    props: {},
+  },
+  {
+    id: "CurrencyTicker",
+    title: "Currency Ticker",
+    description: "Animated scrolling ticker of exchange rates with sparkline micro-charts. Bloomberg terminal aesthetic.",
+    component: CurrencyTicker,
+    durationInFrames: 240,
+    width: 1920,
+    height: 1080,
+    props: {},
+  },
+  {
+    id: "WorkoutRecap",
+    title: "Workout Recap",
+    description: "\"Your Week in Training\" — animated stats with bar charts building up. Spotify Wrapped for the gym.",
+    component: WorkoutRecap,
+    durationInFrames: 210,
+    width: 1920,
+    height: 1080,
+    props: {},
+  },
+  {
+    id: "CodeCommitCounter",
+    title: "Commit Counter",
+    description: "Animated counter showing lines of code, commits, PRs merged with satisfying count-up and glow effects.",
+    component: CodeCommitCounter,
+    durationInFrames: 210,
+    width: 1920,
+    height: 1080,
+    props: {},
+  },
 ];
 
 const App: React.FC = () => {
@@ -62,7 +128,7 @@ const App: React.FC = () => {
       </header>
 
       {/* Tabs */}
-      <div style={{ display: "flex", gap: 8, marginBottom: 24 }}>
+      <div style={{ display: "flex", gap: 8, marginBottom: 24, flexWrap: "wrap" }}>
         {COMPOSITIONS.map((c, i) => (
           <button
             key={c.id}

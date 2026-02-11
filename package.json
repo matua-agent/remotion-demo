@@ -4,7 +4,8 @@
   "description": "Remotion demo — programmatic video with React",
   "scripts": {
     "dev": "npx remotion studio src/index.ts",
-    "build": "npx remotion render src/index.ts",
+    "build": "npx vite build",
+    "render": "npx remotion render src/index.ts",
     "render:stats": "npx remotion render src/index.ts StatsCard out/stats.mp4",
     "render:kinetic": "npx remotion render src/index.ts KineticTypography out/kinetic.mp4",
     "render:logo": "npx remotion render src/index.ts LogoReveal out/logo.mp4"

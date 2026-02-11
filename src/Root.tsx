@@ -3,6 +3,12 @@ import { Composition } from "remotion";
 import { StatsCard } from "./StatsCard";
 import { KineticTypography } from "./KineticTypography";
 import { LogoReveal } from "./LogoReveal";
+import { GitHubHeatmap } from "./GitHubHeatmap";
+import { DurabilityDecay } from "./DurabilityDecay";
+import { PortfolioShowcase } from "./PortfolioShowcase";
+import { CurrencyTicker } from "./CurrencyTicker";
+import { WorkoutRecap } from "./WorkoutRecap";
+import { CodeCommitCounter } from "./CodeCommitCounter";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -37,6 +43,54 @@ export const RemotionRoot: React.FC = () => {
         id="LogoReveal"
         component={LogoReveal}
         durationInFrames={120}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="GitHubHeatmap"
+        component={GitHubHeatmap}
+        durationInFrames={240}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="DurabilityDecay"
+        component={DurabilityDecay}
+        durationInFrames={210}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="PortfolioShowcase"
+        component={PortfolioShowcase}
+        durationInFrames={240}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CurrencyTicker"
+        component={CurrencyTicker}
+        durationInFrames={240}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="WorkoutRecap"
+        component={WorkoutRecap}
+        durationInFrames={210}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CodeCommitCounter"
+        component={CodeCommitCounter}
+        durationInFrames={210}
         fps={30}
         width={1920}
         height={1080}
